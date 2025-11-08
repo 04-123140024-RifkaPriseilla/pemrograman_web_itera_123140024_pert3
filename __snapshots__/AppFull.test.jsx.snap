@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pengujian Gabungan Komponen App 5. Snapshot test komponen App 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="app-root"
+  >
+    <h1>
+      Aplikasi Manajemen Buku Pribadi
+    </h1>
+    <button>
+      Tambah
+    </button>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`Pengujian Komponen App 5. Snapshot test komponen App 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="app-root"
+  >
+    <h1>
+      Aplikasi Manajemen Buku Pribadi
+    </h1>
+    <button>
+      Tambah
+    </button>
+  </div>
+</DocumentFragment>
+`;
